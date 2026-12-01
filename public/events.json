@@ -1,61 +1,5 @@
 [
   {
-    "title": "Nov/Dec Art Class",
-    "location": "115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
-    "description": "<a href=\"https://www.eventbrite.com/e/art-class-and-creative-time-november-december-2026-tickets-2003417564867?aff=oddtdtcreator\"><b>Sign up for all 7 weeks! </b></a><br><br><p><strong><strong>What: <",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-11-29",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 1
-  },
-  {
-    "title": "Gentle Stretch and Movement Sit Fit. VIRTUAL Class",
-    "date": "2026-11-30",
-    "city": "Virtual",
-    "sports": [
-      "fitness"
-    ],
-    "description": "Virtual gentle stretch and movement class.",
-    "free": null,
-    "recurring": true,
-    "url": "https://borp.app.neoncrm.com/np/clients/borp/publicaccess/eventCalendarBig.jsp?year=2026&month=10",
-    "org": "BORP",
-    "lat": 37.2418572,
-    "lng": -121.7874949,
-    "id": 2
-  },
-  {
-    "title": "DIII Wheelchair Basketball Practice: Hayward",
-    "date": "2026-11-30",
-    "city": "Hayward",
-    "sports": [
-      "wheelchair basketball"
-    ],
-    "description": "Division III wheelchair basketball practice session.",
-    "free": null,
-    "recurring": true,
-    "url": "https://borp.app.neoncrm.com/np/clients/borp/publicaccess/eventCalendarBig.jsp?year=2026&month=10",
-    "org": "BORP",
-    "lat": 37.6688205,
-    "lng": -122.080796,
-    "id": 3
-  },
-  {
-    "title": "Sit-Fit - online with Nathan",
-    "location": "online",
-    "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-11-30",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 4
-  },
-  {
     "title": "Adaptive Fitness - Felton!!!",
     "location": "CrossFit SCM, 6500 CA-9, Felton, CA 95018, USA",
     "description": "<u></u><b>Adaptive Fitness Class!!!</b><br>A full body workout adapted to your needs/desires. <br>It can include: cardio, weights, balance and stretching.  <b><br></b><br><b>Who:</b> You<br><b>What:</",
@@ -65,7 +9,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 5
+    "id": 1
   },
   {
     "title": "Low Stem Swim Time",
@@ -77,7 +21,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 6
+    "id": 2
   },
   {
     "title": "CYT - Charlie Brown's Christmas",
@@ -89,7 +33,7 @@
     "org": "Shared Adventures",
     "lat": 37.0510595,
     "lng": -122.014684,
-    "id": 7
+    "id": 3
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -101,7 +45,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 8
+    "id": 4
   },
   {
     "title": "29th Annual BORP Goalball Invitational Tournament",
@@ -117,7 +61,7 @@
     "org": "BORP",
     "lat": 37.8708393,
     "lng": -122.272863,
-    "id": 9
+    "id": 5
   },
   {
     "title": "29th Annual BORP Goalball Invitational Tournament",
@@ -133,7 +77,7 @@
     "org": "BORP",
     "lat": 37.8708393,
     "lng": -122.272863,
-    "id": 10
+    "id": 6
   },
   {
     "title": "CAF-NorCal Holiday Party",
@@ -147,7 +91,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 11
+    "id": 7
   },
   {
     "title": "2026 Tahoe Polar Plunge",
@@ -157,7 +101,7 @@
     "url": "https://sonc.org/events-calendar/2026-tahoe-polar-plunge/",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 12
+    "id": 8
   },
   {
     "title": "2026 Lake Tahoe Polar Plunge",
@@ -167,7 +111,7 @@
     "url": "https://p2p.onecause.com/tahoe",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 13
+    "id": 9
   },
   {
     "title": "Holiday Party",
@@ -179,7 +123,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 14
+    "id": 10
   },
   {
     "title": "Holiday Train Ride",
@@ -191,7 +135,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 15
+    "id": 11
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -203,7 +147,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 16
+    "id": 12
   },
   {
     "title": "Life on Wheels",
@@ -215,7 +159,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 17
+    "id": 13
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -227,7 +171,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 18
+    "id": 14
   },
   {
     "title": "Low Stem Swim Time",
@@ -239,7 +183,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 19
+    "id": 15
   },
   {
     "title": "2026 Pleasanton Floor Hockey Regional",
@@ -249,7 +193,7 @@
     "url": "https://sonc.org/events-calendar/2026-pleasanton-floor-hockey-regional/",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 20
+    "id": 16
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -261,7 +205,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 21
+    "id": 17
   },
   {
     "title": "2026 Pleasanton Floor Hockey Regional Competition",
@@ -271,7 +215,7 @@
     "url": "https://sonc.org/events-calendar/pleasanton-floor-hockey-regional-competition/",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 22
+    "id": 18
   },
   {
     "title": "2026 Oakdale Polar Plunge",
@@ -281,7 +225,7 @@
     "url": "https://p2p.onecause.com/oakdaleplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 23
+    "id": 19
   },
   {
     "title": "Board Meeting",
@@ -297,7 +241,7 @@
     "org": "BAADS",
     "lat": 37.7879363,
     "lng": -122.4075201,
-    "id": 24
+    "id": 20
   },
   {
     "title": "Nov/Dec Art Class",
@@ -309,7 +253,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 25
+    "id": 21
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -321,7 +265,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 26
+    "id": 22
   },
   {
     "title": "Bingo - in Person!",
@@ -333,7 +277,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 27
+    "id": 23
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -345,7 +289,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 28
+    "id": 24
   },
   {
     "title": "Nutcracker - Dress Rehersal",
@@ -357,7 +301,7 @@
     "org": "Shared Adventures",
     "lat": 36.9941295,
     "lng": -121.8903368,
-    "id": 29
+    "id": 25
   },
   {
     "title": "Low Stem Swim Time",
@@ -369,7 +313,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 30
+    "id": 26
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -381,7 +325,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 31
+    "id": 27
   },
   {
     "title": "3v3 Wheelchair Basketball Tournament",
@@ -397,7 +341,7 @@
     "org": "BORP",
     "lat": 37.8708393,
     "lng": -122.272863,
-    "id": 32
+    "id": 28
   },
   {
     "title": "Archery at DeLaVeaga",
@@ -409,7 +353,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 33
+    "id": 29
   },
   {
     "title": "Flynn Creek Circus",
@@ -421,7 +365,7 @@
     "org": "Shared Adventures",
     "lat": 36.9754902,
     "lng": -121.9536171,
-    "id": 34
+    "id": 30
   },
   {
     "title": "Nov/Dec Art Class",
@@ -433,7 +377,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 35
+    "id": 31
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -445,7 +389,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 36
+    "id": 32
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -457,7 +401,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 37
+    "id": 33
   },
   {
     "title": "Low Stem Swim Time",
@@ -469,7 +413,19 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 38
+    "id": 34
+  },
+  {
+    "title": "Sit-Fit - online with Nathan",
+    "location": "online",
+    "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-04",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 35
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -481,7 +437,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 39
+    "id": 36
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -493,7 +449,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 40
+    "id": 37
   },
   {
     "title": "CAF-NorCal Adaptive Swim Clinic",
@@ -507,7 +463,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 41
+    "id": 38
   },
   {
     "title": "\"Not Medically Necessary\" Film Screening",
@@ -519,7 +475,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 42
+    "id": 39
   },
   {
     "title": "Life on Wheels",
@@ -531,7 +487,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 43
+    "id": 40
   },
   {
     "title": "Archery at DeLaVeaga",
@@ -543,7 +499,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 44
+    "id": 41
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -555,7 +511,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 45
+    "id": 42
   },
   {
     "title": "Santa Cruz Warriors Game",
@@ -567,7 +523,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 46
+    "id": 43
   },
   {
     "title": "Bowling at the Boardwalk",
@@ -579,7 +535,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 47
+    "id": 44
   },
   {
     "title": "2027 Alamo Young Athletes",
@@ -589,7 +545,7 @@
     "url": "https://sonc.org/events-calendar/2027-alamo-young-athletes/",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 48
+    "id": 45
   },
   {
     "title": "Spring Sport Registration Period",
@@ -599,7 +555,7 @@
     "url": "https://sonc.org/our-programs/sports/athlete-sport-registration/#registration-periods",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 49
+    "id": 46
   },
   {
     "title": "Life on Wheels",
@@ -611,7 +567,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 50
+    "id": 47
   },
   {
     "title": "Bowling at the Boardwalk",
@@ -623,7 +579,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 51
+    "id": 48
   },
   {
     "title": "2027 San Mateo County Polar Plunge",
@@ -633,7 +589,7 @@
     "url": "https://p2p.onecause.com/sanmateoplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 52
+    "id": 49
   },
   {
     "title": "2027 Trinity County Polar Plunge",
@@ -643,7 +599,7 @@
     "url": "https://p2p.onecause.com/trinityplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 53
+    "id": 50
   },
   {
     "title": "Archery at DeLaVeaga",
@@ -655,7 +611,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 54
+    "id": 51
   },
   {
     "title": "2027 Stanislaus County Polar Plunge",
@@ -665,7 +621,7 @@
     "url": "https://p2p.onecause.com/stanislausplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 55
+    "id": 52
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -677,7 +633,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 56
+    "id": 53
   },
   {
     "title": "2027 Lake County Polar Plunge",
@@ -687,7 +643,7 @@
     "url": "https://p2p.onecause.com/lakecountyplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 57
+    "id": 54
   },
   {
     "title": "2027 Shasta County Polar Plunge",
@@ -697,7 +653,7 @@
     "url": "https://p2p.onecause.com/shastacountyplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 58
+    "id": 55
   },
   {
     "title": "2027 Santa Cruz Polar Plunge",
@@ -707,7 +663,7 @@
     "url": "https://p2p.onecause.com/santacruzplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 59
+    "id": 56
   },
   {
     "title": "2027 Tuolumne County Polar Plunge",
@@ -717,7 +673,7 @@
     "url": "https://p2p.onecause.com/tuolumneplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 60
+    "id": 57
   },
   {
     "title": "2027 Ukiah Polar Plunge",
@@ -727,7 +683,7 @@
     "url": "https://p2p.onecause.com/ukiahplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 61
+    "id": 58
   },
   {
     "title": "2027 Fresno Basketball Regional Competition",
@@ -737,7 +693,7 @@
     "url": "https://sonc.org/events-calendar/2027-fresno-basketball-regional-competition/",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 62
+    "id": 59
   },
   {
     "title": "2027 Greater Sacramento Area Polar Plunge",
@@ -747,7 +703,7 @@
     "url": "https://p2p.onecause.com/greatersacplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 63
+    "id": 60
   },
   {
     "title": "2027 Fort Bragg Polar Plunge",
@@ -757,7 +713,7 @@
     "url": "https://p2p.onecause.com/fortbraggplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 64
+    "id": 61
   },
   {
     "title": "2027 Siskiyou County Polar Plunge",
@@ -767,7 +723,7 @@
     "url": "https://p2p.onecause.com/siskiyouplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 65
+    "id": 62
   },
   {
     "title": "2027 Bay Area Polar Plunge",
@@ -777,7 +733,7 @@
     "url": "https://p2p.onecause.com/bayareaplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 66
+    "id": 63
   },
   {
     "title": "2027 Fresno Polar Plunge",
@@ -787,7 +743,7 @@
     "url": "https://p2p.onecause.com/fresnopolarplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 67
+    "id": 64
   },
   {
     "title": "2027 Sonoma County Polar Plunge",
@@ -797,7 +753,7 @@
     "url": "https://p2p.onecause.com/sonomaplunge",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 68
+    "id": 65
   },
   {
     "title": "SCruz Mission Field Trip",
@@ -809,7 +765,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 69
+    "id": 66
   },
   {
     "title": "Wonderball Dance",
@@ -821,7 +777,7 @@
     "org": "Shared Adventures",
     "lat": 36.9941295,
     "lng": -121.8903368,
-    "id": 70
+    "id": 67
   },
   {
     "title": "2027 Bocce Bash",
@@ -831,7 +787,7 @@
     "url": "https://sonc.org/events-calendar/bocce-bash/",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 71
+    "id": 68
   },
   {
     "title": "2027 Monterey SELPA Unified Track and Field",
@@ -841,7 +797,7 @@
     "url": "https://sonc.org/events-calendar/2026-monterey-selpa-unified-track-and-field/",
     "city": "",
     "org": "Special Olympics NorCal",
-    "id": 72
+    "id": 69
   },
   {
     "title": "Park Day",
@@ -853,7 +809,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 73
+    "id": 70
   },
   {
     "title": "DOB",
@@ -865,7 +821,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 74
+    "id": 71
   },
   {
     "title": "stRoll at Henry Cowell Redwoods",
@@ -877,6 +833,6 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 75
+    "id": 72
   }
 ]
