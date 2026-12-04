@@ -1,17 +1,5 @@
 [
   {
-    "title": "Low Stem Swim Time",
-    "location": "Simpkins Family Swim Center, 979 17th Ave, Santa Cruz, CA 95062, USA",
-    "description": "When you check in at the desk, just let them know you are with Shared Adventures and the fee will be covered by us.  Please report to the desk any behaviors that are over stimulating to you.",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-03",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 1
-  },
-  {
     "title": "Adaptive Fitness -SCruz",
     "location": "100 Pioneer St suite c2, Santa Cruz, CA 95060, USA",
     "description": "A time to get add strength, balance, cardio skills and improve your health.<br>Certified instructors will be there to guide you.<br>It's a feel good and healthy time.<br><br>Please sign up so we can a",
@@ -21,7 +9,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 2
+    "id": 1
   },
   {
     "title": "CYT - Charlie Brown's Christmas",
@@ -33,7 +21,7 @@
     "org": "Shared Adventures",
     "lat": 37.0510595,
     "lng": -122.014684,
-    "id": 3
+    "id": 2
   },
   {
     "title": "29th Annual BORP Goalball Invitational Tournament",
@@ -49,7 +37,7 @@
     "org": "BORP",
     "lat": 37.8708393,
     "lng": -122.272863,
-    "id": 4
+    "id": 3
   },
   {
     "title": "29th Annual BORP Goalball Invitational Tournament",
@@ -65,7 +53,7 @@
     "org": "BORP",
     "lat": 37.8708393,
     "lng": -122.272863,
-    "id": 5
+    "id": 4
   },
   {
     "title": "CAF-NorCal Holiday Party",
@@ -79,28 +67,38 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 6
+    "id": 5
   },
   {
     "title": "2026 Tahoe Polar Plunge",
-    "location": "",
-    "description": "Thank you for volunteering at the Tahoe Polar Plunge! Volunteers play a vital role in creating a fun, safe, and memorable experience for participants, athletes, and spectators while supporting Special",
-    "url": "https://sonc.org/events-calendar/2026-tahoe-polar-plunge/",
     "date": "2026-12-06",
+    "location": "",
+    "description": "Be part of the excitement at the Tahoe Polar Plunge and help make a difference for Special Olympics Northern California! Volunteers are the heart of this event, helping create a fun and welcoming expe",
+    "url": "https://sonc.org/events-calendar/2026-tahoe-polar-plunge/",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 6
+  },
+  {
+    "title": "2026 Lake Tahoe Polar Plunge",
+    "date": "2026-12-06",
+    "location": "South Lake Tahoe",
+    "description": "Join our epic fundraising tradition at the Lake Tahoe Polar Plunge! Hop, skip or dip into Lake Tahoe for a great cause.",
+    "url": "https://p2p.onecause.com/tahoe",
     "city": "",
     "org": "Special Olympics NorCal",
     "id": 7
   },
   {
-    "title": "2026 Lake Tahoe Polar Plunge",
-    "location": "Camp Richardson Marina, 1900 Jameson Beach Road, South Lake Tahoe, CA, 96150, United States",
-    "description": "Join us for the 2026 Lake Tahoe Polar Plunge in unforgettable fashion at South Lake Tahoe, as we officially launch our Polar Plunge season! Set against the stunning, snowy backdrop, this signature eve",
-    "url": "https://p2p.onecause.com/tahoe#new_tab",
+    "title": "Holiday Train Ride",
+    "location": "Santa Cruz Beach Boardwalk, 400 Beach St, Santa Cruz, CA 95060, USA",
+    "description": "<a href=\"https://www.eventbrite.com/e/2004267685601?aff=oddtdtcreator\">More Info and Sign up-Click Here</a>",
+    "url": "https://sharedadventures.org/events/",
     "date": "2026-12-06",
-    "city": "South Lake Tahoe",
-    "org": "Special Olympics NorCal",
-    "lat": 38.9319293,
-    "lng": -119.9780188,
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
     "id": 8
   },
   {
@@ -116,18 +114,6 @@
     "id": 9
   },
   {
-    "title": "Holiday Train Ride",
-    "location": "Santa Cruz Beach Boardwalk, 400 Beach St, Santa Cruz, CA 95060, USA",
-    "description": "<a href=\"https://www.eventbrite.com/e/2004267685601?aff=oddtdtcreator\">More Info and Sign up-Click Here</a>",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-06",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 10
-  },
-  {
     "title": "Sit-Fit - online with Nathan",
     "location": "online",
     "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
@@ -137,7 +123,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 11
+    "id": 10
   },
   {
     "title": "Life on Wheels",
@@ -149,7 +135,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 12
+    "id": 11
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -161,7 +147,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 13
+    "id": 12
   },
   {
     "title": "Low Stem Swim Time",
@@ -173,19 +159,17 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 14
+    "id": 13
   },
   {
     "title": "2026 Pleasanton Floor Hockey Regional",
-    "location": "Alameda County Fairgrounds, 4501 Pleasanton Avenue, Pleasanton, CA, 94566, United States",
-    "description": "This regional competition is the culmination of the floor hockey season and our last competition for the year! Over 400 athletes from Alameda, Contra Costa, El Dorado, Sacramento, San Francisco, Santa",
-    "url": "https://sonc.org/events-calendar/2026-pleasanton-floor-hockey-regional/",
     "date": "2026-12-11",
-    "city": "Pleasanton",
+    "location": "Pleasanton",
+    "description": "Support athletes as they go for the gold!! Registration Closes: December 11, 2026 Location: Alameda County Fairgrounds 4501 Pleasanton Avenue Pleasanton, CA 94566",
+    "url": "https://sonc.org/events-calendar/2026-pleasanton-floor-hockey-regional/",
+    "city": "",
     "org": "Special Olympics NorCal",
-    "lat": 37.6624312,
-    "lng": -121.8746789,
-    "id": 15
+    "id": 14
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -197,31 +181,27 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 16
+    "id": 15
   },
   {
     "title": "2026 Pleasanton Floor Hockey Regional Competition",
-    "location": "Alameda County Fairgrounds, 2005 Valley Ave Gate 8, Pleasanton, CA, 94566, United States",
-    "description": "This Pleasanton Floor Hockey Regional Competition is the culmination of the 8-week Floor Hockey season for Special Olympics Northern California athletes competing for Alameda, Contra Costa, El Dorado,",
-    "url": "https://sonc.org/events-calendar/pleasanton-floor-hockey-regional-competition/",
     "date": "2026-12-12",
-    "city": "Pleasanton",
+    "location": "Pleasanton",
+    "description": "This regional competition is the culmination of the floor hockey season and our last competition for the year! Over 400 athletes from Alameda, Contra Costa, El Dorado, Sacramento, San Francisco, Santa",
+    "url": "https://sonc.org/events-calendar/pleasanton-floor-hockey-regional-competition/",
+    "city": "",
     "org": "Special Olympics NorCal",
-    "lat": 37.6624312,
-    "lng": -121.8746789,
-    "id": 17
+    "id": 16
   },
   {
     "title": "2026 Oakdale Polar Plunge",
-    "location": "Royse Memorial Pool, 555 North 3rd Avenue, Oakdale, California, 95361, United States",
-    "description": "Ready to brave the waters for Special Olympics Northern California? If you can grin and “bear” it, join us for the inaugural Oakdale Polar Plunge and make a splash for Special Olympics athletes!     T",
-    "url": "https://p2p.onecause.com/oakdaleplunge#new_tab",
     "date": "2026-12-12",
-    "city": "Oakdale",
+    "location": "Oakdale",
+    "description": "Hosted by the Oakdale Police Department participants raise funds and then jump into chilly waters for the athletes of Special Olympics NorCal.",
+    "url": "https://p2p.onecause.com/oakdaleplunge",
+    "city": "",
     "org": "Special Olympics NorCal",
-    "lat": 37.7665947,
-    "lng": -120.8471545,
-    "id": 18
+    "id": 17
   },
   {
     "title": "Board Meeting",
@@ -237,7 +217,7 @@
     "org": "BAADS",
     "lat": 37.7879363,
     "lng": -122.4075201,
-    "id": 19
+    "id": 18
   },
   {
     "title": "Nov/Dec Art Class",
@@ -249,7 +229,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 20
+    "id": 19
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -261,7 +241,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 21
+    "id": 20
   },
   {
     "title": "Bingo - in Person!",
@@ -273,7 +253,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 22
+    "id": 21
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -285,7 +265,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 23
+    "id": 22
   },
   {
     "title": "Low Stem Swim Time",
@@ -297,7 +277,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 24
+    "id": 23
   },
   {
     "title": "Nutcracker - Dress Rehersal",
@@ -309,7 +289,7 @@
     "org": "Shared Adventures",
     "lat": 36.9941295,
     "lng": -121.8903368,
-    "id": 25
+    "id": 24
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -321,7 +301,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 26
+    "id": 25
   },
   {
     "title": "3v3 Wheelchair Basketball Tournament",
@@ -337,7 +317,7 @@
     "org": "BORP",
     "lat": 37.8708393,
     "lng": -122.272863,
-    "id": 27
+    "id": 26
   },
   {
     "title": "Flynn Creek Circus",
@@ -349,7 +329,7 @@
     "org": "Shared Adventures",
     "lat": 36.9754902,
     "lng": -121.9536171,
-    "id": 28
+    "id": 27
   },
   {
     "title": "Archery at DeLaVeaga",
@@ -361,7 +341,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 29
+    "id": 28
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -373,7 +353,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 30
+    "id": 29
   },
   {
     "title": "Nov/Dec Art Class",
@@ -385,7 +365,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 31
+    "id": 30
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -397,7 +377,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 32
+    "id": 31
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -409,7 +389,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 33
+    "id": 32
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -421,7 +401,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 34
+    "id": 33
   },
   {
     "title": "Low Stem Swim Time",
@@ -433,7 +413,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 35
+    "id": 34
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -445,7 +425,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 36
+    "id": 35
   },
   {
     "title": "CAF-NorCal Adaptive Swim Clinic",
@@ -459,7 +439,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 37
+    "id": 36
   },
   {
     "title": "\"Not Medically Necessary\" Film Screening",
@@ -471,7 +451,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 38
+    "id": 37
   },
   {
     "title": "Life on Wheels",
@@ -483,7 +463,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 39
+    "id": 38
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -495,6 +475,18 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
+    "id": 39
+  },
+  {
+    "title": "Low Stem Swim Time",
+    "location": "Simpkins Family Swim Center, 979 17th Ave, Santa Cruz, CA 95062, USA",
+    "description": "When you check in at the desk, just let them know you are with Shared Adventures and the fee will be covered by us.  Please report to the desk any behaviors that are over stimulating to you.",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-14",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
     "id": 40
   },
   {
@@ -510,9 +502,9 @@
     "id": 41
   },
   {
-    "title": "Indoor Rock Climbing at P.E.",
-    "location": "Pacific Edge Climbing Gym, 104 Bronson St #12, Santa Cruz, CA 95062, USA",
-    "description": "Come try out climbing.<br>We&#39\\;ll have a certified belayer for you.<br>Beginners and Advanced routes available.<br>We have a harness chair for those with mobility challenges.<br><a href=\"https://ww",
+    "title": "Balloon Art Class",
+    "location": "115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
+    "description": "A special art class with Leigh Ann who does our balloons at spring dance and camp. She will be teaching you how to make simple creative balloon designs.<br><br><a href=\"https://www.eventbrite.com/e/20",
     "url": "https://sharedadventures.org/events/",
     "date": "2027-01-17",
     "city": "Santa Cruz",
@@ -522,9 +514,9 @@
     "id": 42
   },
   {
-    "title": "Balloon Art Class",
-    "location": "115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
-    "description": "A special art class with Leigh Ann who does our balloons at spring dance and camp. She will be teaching you how to make simple creative balloon designs.<br><br><a href=\"https://www.eventbrite.com/e/20",
+    "title": "Indoor Rock Climbing at P.E.",
+    "location": "Pacific Edge Climbing Gym, 104 Bronson St #12, Santa Cruz, CA 95062, USA",
+    "description": "Come try out climbing.<br>We&#39\\;ll have a certified belayer for you.<br>Beginners and Advanced routes available.<br>We have a harness chair for those with mobility challenges.<br><a href=\"https://ww",
     "url": "https://sharedadventures.org/events/",
     "date": "2027-01-17",
     "city": "Santa Cruz",
@@ -558,6 +550,16 @@
     "id": 45
   },
   {
+    "title": "Spring Sport Registration Period",
+    "date": "2027-02-01",
+    "location": "",
+    "description": "Learn how to join available bocce, swimming, tennis and track &#038; field teams and activities.",
+    "url": "https://sonc.org/our-programs/sports/athlete-sport-registration/#registration-periods",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 46
+  },
+  {
     "title": "Life on Wheels",
     "location": "21340 E Cliff Dr, Santa Cruz, CA 95062, USA",
     "description": "Come check out this monthly peer support group for those living “life on wheels.” This group is geared towards connecting people utilizing manual and power wheelchair mobility. It will serve as a plac",
@@ -567,7 +569,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 46
+    "id": 47
   },
   {
     "title": "Bowling at the Boardwalk",
@@ -579,7 +581,27 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 47
+    "id": 48
+  },
+  {
+    "title": "2027 San Mateo County Polar Plunge",
+    "date": "2027-02-20",
+    "location": "San Mateo",
+    "description": "Join the fun at the San Mateo County Polar Plunge! Dip into San Francisco Bay for a great cause.",
+    "url": "https://p2p.onecause.com/sanmateoplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 49
+  },
+  {
+    "title": "2027 Trinity County Polar Plunge",
+    "date": "2027-02-20",
+    "location": "Douglas City",
+    "description": "Join the 2027 Trinity County Polar Plunge and make a splash for area athletes.",
+    "url": "https://p2p.onecause.com/trinityplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 50
   },
   {
     "title": "Archery at DeLaVeaga",
@@ -591,7 +613,17 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 48
+    "id": 51
+  },
+  {
+    "title": "2027 Stanislaus County Polar Plunge",
+    "date": "2027-02-21",
+    "location": "Patterson",
+    "description": "Jump in for athletes at the 2027 Stanislaus County Polar Plunge at the Patterson Aquatic Center.",
+    "url": "https://p2p.onecause.com/stanislausplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 52
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -603,7 +635,139 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 49
+    "id": 53
+  },
+  {
+    "title": "2027 Lake County Polar Plunge",
+    "date": "2027-02-27",
+    "location": "Kelseyville",
+    "description": "Make a splash for inclusion in Lake County at the 2027 Polar Plunge.",
+    "url": "https://p2p.onecause.com/lakecountyplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 54
+  },
+  {
+    "title": "2027 Shasta County Polar Plunge",
+    "date": "2027-02-27",
+    "location": "Whiskeytown",
+    "description": "Support local Special Olympics athletes at the Shasta County Polar Plunge at Oak Bottom Marina in Whiskeytown.",
+    "url": "https://p2p.onecause.com/shastacountyplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 55
+  },
+  {
+    "title": "2027 Santa Cruz Polar Plunge",
+    "date": "2027-02-27",
+    "location": "Santa Cruz",
+    "description": "Splash into the Pacific Ocean by the famous Beach Boardwalk at the 2027 Santa Cruz Polar Plunge benefitting Special Olympics NorCal athletes.",
+    "url": "https://p2p.onecause.com/santacruzplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 56
+  },
+  {
+    "title": "2027 Tuolumne County Polar Plunge",
+    "date": "2027-02-27",
+    "location": "Jamestown",
+    "description": "Splash in for Special Olympics NorCal athletes at the 2027 Tuolumne County Polar Plunge at Don Pedro Lake.",
+    "url": "https://p2p.onecause.com/tuolumneplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 57
+  },
+  {
+    "title": "2027 Ukiah Polar Plunge",
+    "date": "2027-02-28",
+    "location": "",
+    "description": "The Ukiah Polar Plunge is back! Join us for a chilly dip into chilly waters as we make a splash for cash for Special Olympics NorCal!",
+    "url": "https://p2p.onecause.com/ukiahplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 58
+  },
+  {
+    "title": "Tie dye class",
+    "location": "115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
+    "description": "A special tie dye class with Jeremy<br>He will help you create something that will last a long time.  Come try it out. <br><a href=\"https://www.eventbrite.com/e/2005914005789?aff=oddtdtcreator\">Sign u",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-02-28",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 59
+  },
+  {
+    "title": "2027 Fresno Basketball Regional Competition",
+    "date": "2027-03-06",
+    "location": "Clovis",
+    "description": "Registration Closes: March 06, 2027 Location: Clovis East High School 2940 Leonard Avenue Clovis, CA 93619",
+    "url": "https://sonc.org/events-calendar/2027-fresno-basketball-regional-competition/",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 60
+  },
+  {
+    "title": "2027 Greater Sacramento Area Polar Plunge",
+    "date": "2027-03-06",
+    "location": "Granite Bay",
+    "description": "Jump into Granite Bay at the Sacramento Polar Plunge! Kick off your day with a scenic 5K run or 1-mile walk, then cool down by taking the plunge.",
+    "url": "https://p2p.onecause.com/greatersacplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 61
+  },
+  {
+    "title": "2027 Fort Bragg Polar Plunge",
+    "date": "2027-03-06",
+    "location": "Fort Bragg",
+    "description": "Splash in for athletes at the 2027 Fort Bragg Polar Plunge! Do something special and make an impact for inclusion.",
+    "url": "https://p2p.onecause.com/fortbraggplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 62
+  },
+  {
+    "title": "2027 Siskiyou County Polar Plunge",
+    "date": "2027-03-06",
+    "location": "Weed",
+    "description": "Sign up to plunge in Siskiyou County. Make a splash and an impact for Special Olympics NorCal athletes.",
+    "url": "https://p2p.onecause.com/siskiyouplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 63
+  },
+  {
+    "title": "2027 Bay Area Polar Plunge",
+    "date": "2027-03-20",
+    "location": "Alameda",
+    "description": "Splash into San Francisco Bay in Alameda at the Bay Area Polar Plunge. Start with an optional 5K along the water before jumping in to support athletes.",
+    "url": "https://p2p.onecause.com/bayareaplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 64
+  },
+  {
+    "title": "2027 Fresno Polar Plunge",
+    "date": "2027-03-20",
+    "location": "Friant",
+    "description": "Support Central Valley Special Olympics athletes at the 2027 Fresno Polar Plunge. Jump into Millerton Lake, have a blast, make an impact.",
+    "url": "https://p2p.onecause.com/fresnopolarplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 65
+  },
+  {
+    "title": "2027 Sonoma County Polar Plunge",
+    "date": "2027-03-20",
+    "location": "",
+    "description": "Dip into the Pacific Ocean at Doran Beach in Bodega at the Sonoma County Polar Plunge. Have a blast while raising funds for athletes.",
+    "url": "https://p2p.onecause.com/sonomaplunge",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 66
   },
   {
     "title": "SCruz Mission Field Trip",
@@ -615,7 +779,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 50
+    "id": 67
   },
   {
     "title": "Wonderball Dance",
@@ -627,7 +791,27 @@
     "org": "Shared Adventures",
     "lat": 36.9941295,
     "lng": -121.8903368,
-    "id": 51
+    "id": 68
+  },
+  {
+    "title": "2027 Bocce Bash",
+    "date": "2027-05-06",
+    "location": "Los Gatos",
+    "description": "Join Bay Area sports stars, business leaders, and elected officials in the spirit of inclusion at the 2027 Bocce Bash! Play in a fun, competitive bocce tournament alongside Special Olympics athletes, ",
+    "url": "https://sonc.org/events-calendar/bocce-bash/",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 69
+  },
+  {
+    "title": "2027 Monterey SELPA Unified Track and Field",
+    "date": "2027-05-07",
+    "location": "",
+    "description": "",
+    "url": "https://sonc.org/events-calendar/2026-monterey-selpa-unified-track-and-field/",
+    "city": "",
+    "org": "Special Olympics NorCal",
+    "id": 70
   },
   {
     "title": "Park Day",
@@ -639,7 +823,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 52
+    "id": 71
   },
   {
     "title": "DOB",
@@ -651,7 +835,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 53
+    "id": 72
   },
   {
     "title": "stRoll at Henry Cowell Redwoods",
@@ -663,6 +847,6 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 54
+    "id": 73
   }
 ]
