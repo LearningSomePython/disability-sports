@@ -1,21 +1,21 @@
 {
-  "updated": "2026-12-05",
-  "total": 54,
+  "updated": "2026-12-06",
+  "total": 53,
   "sources": {
     "BORP": {
-      "count": 3,
+      "count": 2,
       "method": "kept-previous",
       "stale": true,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011ChjJN1VJQ5CqK1iTGqPUa, path: /v1/messages, type: not_found_error)",
-      "checked": "2026-12-05",
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011ChmBrgy5WzzfyCnFNarFK, path: /v1/messages, type: not_found_error)",
+      "checked": "2026-12-06",
       "lastFresh": "unknown"
     },
     "CAF NorCal": {
       "count": 3,
       "method": "kept-previous",
       "stale": true,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011ChjJNW5G92v7miftZEFME, path: /v1/messages, type: not_found_error)",
-      "checked": "2026-12-05",
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011ChmBsAPLtHHaU9xTbbzZD, path: /v1/messages, type: not_found_error)",
+      "checked": "2026-12-06",
       "lastFresh": "unknown"
     },
     "Special Olympics NorCal": {
@@ -23,40 +23,40 @@
       "method": "feed",
       "stale": false,
       "error": "",
-      "checked": "2026-12-05",
-      "lastFresh": "2026-12-05"
+      "checked": "2026-12-06",
+      "lastFresh": "2026-12-06"
     },
     "BAADS": {
       "count": 1,
       "method": "kept-previous",
       "stale": true,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011ChjJPvduPru9BYMu1EA1c, path: /v1/messages, type: not_found_error)",
-      "checked": "2026-12-05",
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011ChmBsYPArCdob4BdePUzp, path: /v1/messages, type: not_found_error)",
+      "checked": "2026-12-06",
       "lastFresh": "unknown"
     },
     "Achilles SF Bay Area": {
       "count": 0,
       "method": "none",
       "stale": false,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011ChjJQExEDzHEQsbsBb24c, path: /v1/messages, type: not_found_error)",
-      "checked": "2026-12-05",
-      "lastFresh": "2026-12-05"
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011ChmBstDH5rDz1B7Aw2SVb, path: /v1/messages, type: not_found_error)",
+      "checked": "2026-12-06",
+      "lastFresh": "2026-12-06"
     },
     "Shared Adventures": {
       "count": 42,
       "method": "feed",
       "stale": false,
       "error": "",
-      "checked": "2026-12-05",
-      "lastFresh": "2026-12-05"
+      "checked": "2026-12-06",
+      "lastFresh": "2026-12-06"
     },
     "Move United": {
       "count": 0,
       "method": "none",
       "stale": false,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011ChjJQnCRupGuLzMKFvMmx, path: /v1/messages, type: not_found_error)",
-      "checked": "2026-12-05",
-      "lastFresh": "2026-12-05"
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011ChmBtWSchRC7D6kWekAkJ, path: /v1/messages, type: not_found_error)",
+      "checked": "2026-12-06",
+      "lastFresh": "2026-12-06"
     }
   }
 }
