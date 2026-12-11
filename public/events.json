@@ -1,17 +1,5 @@
 [
   {
-    "title": "Low Stem Swim Time",
-    "location": "Simpkins Family Swim Center, 979 17th Ave, Santa Cruz, CA 95062, USA",
-    "description": "When you check in at the desk, just let them know you are with Shared Adventures and the fee will be covered by us.  Please report to the desk any behaviors that are over stimulating to you.",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-10",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 1
-  },
-  {
     "title": "2026 Pleasanton Floor Hockey Regional",
     "location": "Alameda County Fairgrounds, 4501 Pleasanton Avenue, Pleasanton, CA, 94566, United States",
     "description": "This regional competition is the culmination of the floor hockey season and our last competition for the year! Over 400 athletes from Alameda, Contra Costa, El Dorado, Sacramento, San Francisco, Santa",
@@ -21,7 +9,7 @@
     "org": "Special Olympics NorCal",
     "lat": 37.6624312,
     "lng": -121.8746789,
-    "id": 2
+    "id": 1
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -33,7 +21,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 3
+    "id": 2
   },
   {
     "title": "2026 Pleasanton Floor Hockey Regional Competition",
@@ -45,7 +33,7 @@
     "org": "Special Olympics NorCal",
     "lat": 37.6624312,
     "lng": -121.8746789,
-    "id": 4
+    "id": 3
   },
   {
     "title": "2026 Oakdale Polar Plunge",
@@ -57,7 +45,7 @@
     "org": "Special Olympics NorCal",
     "lat": 37.7665947,
     "lng": -120.8471545,
-    "id": 5
+    "id": 4
   },
   {
     "title": "Board Meeting",
@@ -73,7 +61,7 @@
     "org": "BAADS",
     "lat": 37.7879363,
     "lng": -122.4075201,
-    "id": 6
+    "id": 5
   },
   {
     "title": "Nov/Dec Art Class",
@@ -85,7 +73,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 7
+    "id": 6
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -97,7 +85,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 8
+    "id": 7
   },
   {
     "title": "Bingo - in Person!",
@@ -109,7 +97,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 9
+    "id": 8
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -121,6 +109,18 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
+    "id": 9
+  },
+  {
+    "title": "Nutcracker - Dress Rehersal",
+    "location": "Crocker Theater, 6500 Lower Perimeter Road, Aptos, CA 95003, USA",
+    "description": "Enjoy a dress rehearsal of the 2nd act <br>this is a small showing to mostly our group. <br>Great for those who need a bit more flexibility <br><br><a href=\"https://www.eventbrite.com/e/2004721997460?",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2026-12-17",
+    "city": "Aptos",
+    "org": "Shared Adventures",
+    "lat": 36.9941295,
+    "lng": -121.8903368,
     "id": 10
   },
   {
@@ -136,18 +136,6 @@
     "id": 11
   },
   {
-    "title": "Nutcracker - Dress Rehersal",
-    "location": "Crocker Theater, 6500 Lower Perimeter Road, Aptos, CA 95003, USA",
-    "description": "Enjoy a dress rehearsal of the 2nd act <br>this is a small showing to mostly our group. <br>Great for those who need a bit more flexibility <br><br><a href=\"https://www.eventbrite.com/e/2004721997460?",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-17",
-    "city": "Aptos",
-    "org": "Shared Adventures",
-    "lat": 36.9941295,
-    "lng": -121.8903368,
-    "id": 12
-  },
-  {
     "title": "Adaptive Fitness -SCruz",
     "location": "100 Pioneer St suite c2, Santa Cruz, CA 95060, USA",
     "description": "A time to get add strength, balance, cardio skills and improve your health.<br>Certified instructors will be there to guide you.<br>It's a feel good and healthy time.<br><br>Please sign up so we can a",
@@ -157,7 +145,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 13
+    "id": 12
   },
   {
     "title": "3v3 Wheelchair Basketball Tournament",
@@ -173,7 +161,7 @@
     "org": "BORP",
     "lat": 37.8708393,
     "lng": -122.272863,
-    "id": 14
+    "id": 13
   },
   {
     "title": "Flynn Creek Circus",
@@ -185,7 +173,7 @@
     "org": "Shared Adventures",
     "lat": 36.9754902,
     "lng": -121.9536171,
-    "id": 15
+    "id": 14
   },
   {
     "title": "Archery at DeLaVeaga",
@@ -193,6 +181,18 @@
     "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/arc",
     "url": "https://sharedadventures.org/events/",
     "date": "2026-12-19",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 15
+  },
+  {
+    "title": "Indoor Rock Climbing at P.E.",
+    "location": "Pacific Edge Climbing Gym, 104 Bronson St #12, Santa Cruz, CA 95062, USA",
+    "description": "Come try out climbing.<br>We&#39\\;ll have a certified belayer for you.<br>Beginners and Advanced routes available.<br>We have a harness chair for those with mobility challenges.<br><a href=\"https://ww",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2026-12-20",
     "city": "Santa Cruz",
     "org": "Shared Adventures",
     "lat": 37.050096,
@@ -212,18 +212,6 @@
     "id": 17
   },
   {
-    "title": "Indoor Rock Climbing at P.E.",
-    "location": "Pacific Edge Climbing Gym, 104 Bronson St #12, Santa Cruz, CA 95062, USA",
-    "description": "Come try out climbing.<br>We&#39\\;ll have a certified belayer for you.<br>Beginners and Advanced routes available.<br>We have a harness chair for those with mobility challenges.<br><a href=\"https://ww",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-20",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 18
-  },
-  {
     "title": "Sit-Fit - online with Nathan",
     "location": "online",
     "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
@@ -233,7 +221,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 19
+    "id": 18
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -245,7 +233,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 20
+    "id": 19
   },
   {
     "title": "Low Stem Swim Time",
@@ -257,7 +245,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 21
+    "id": 20
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -269,7 +257,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 22
+    "id": 21
   },
   {
     "title": "CAF-NorCal Adaptive Swim Clinic",
@@ -283,7 +271,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 23
+    "id": 22
   },
   {
     "title": "\"Not Medically Necessary\" Film Screening",
@@ -295,6 +283,18 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
+    "id": 23
+  },
+  {
+    "title": "Art Class",
+    "location": "Midtown Community Center, 115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
+    "description": "Art class starts at 3:30pm with direct instructions for the days projects.<br>It will offer a creative art project each week and if time allows other creative options will be offered.<br>We ask that y",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-10",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
     "id": 24
   },
   {
@@ -442,6 +442,54 @@
     "id": 36
   },
   {
+    "title": "Low Stem Swim Time",
+    "location": "Simpkins Family Swim Center, 979 17th Ave, Santa Cruz, CA 95062, USA",
+    "description": "When you check in at the desk, just let them know you are with Shared Adventures and the fee will be covered by us.  Please report to the desk any behaviors that are over stimulating to you.",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-21",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 37
+  },
+  {
+    "title": "Art Class",
+    "location": "Midtown Community Center, 115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
+    "description": "Art class starts at 3:30pm with direct instructions for the days projects.<br>It will offer a creative art project each week and if time allows other creative options will be offered.<br>We ask that y",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-24",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 38
+  },
+  {
+    "title": "Art Class",
+    "location": "Midtown Community Center, 115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
+    "description": "Art class starts at 3:30pm with direct instructions for the days projects.<br>It will offer a creative art project each week and if time allows other creative options will be offered.<br>We ask that y",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-31",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 39
+  },
+  {
+    "title": "Art Class",
+    "location": "Midtown Community Center, 115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
+    "description": "Art class starts at 3:30pm with direct instructions for the days projects.<br>It will offer a creative art project each week and if time allows other creative options will be offered.<br>We ask that y",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-02-07",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 40
+  },
+  {
     "title": "Life on Wheels",
     "location": "21340 E Cliff Dr, Santa Cruz, CA 95062, USA",
     "description": "Come check out this monthly peer support group for those living “life on wheels.” This group is geared towards connecting people utilizing manual and power wheelchair mobility. It will serve as a plac",
@@ -451,7 +499,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 37
+    "id": 41
   },
   {
     "title": "Bowling at the Boardwalk",
@@ -463,7 +511,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 38
+    "id": 42
   },
   {
     "title": "Archery at DeLaVeaga",
@@ -475,7 +523,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 39
+    "id": 43
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -487,7 +535,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 40
+    "id": 44
   },
   {
     "title": "Tie dye class",
@@ -499,7 +547,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 41
+    "id": 45
   },
   {
     "title": "Life on Wheels",
@@ -511,7 +559,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 42
+    "id": 46
   },
   {
     "title": "SCruz Mission Field Trip",
@@ -523,7 +571,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 43
+    "id": 47
   },
   {
     "title": "Wonderball Dance",
@@ -535,7 +583,7 @@
     "org": "Shared Adventures",
     "lat": 36.9941295,
     "lng": -121.8903368,
-    "id": 44
+    "id": 48
   },
   {
     "title": "Park Day",
@@ -547,7 +595,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 45
+    "id": 49
   },
   {
     "title": "DOB",
@@ -559,7 +607,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 46
+    "id": 50
   },
   {
     "title": "stRoll at Henry Cowell Redwoods",
@@ -571,6 +619,6 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 47
+    "id": 51
   }
 ]
