@@ -1,17 +1,5 @@
 [
   {
-    "title": "Sit-Fit - online with Nathan",
-    "location": "online",
-    "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-14",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 1
-  },
-  {
     "title": "Bingo - in Person!",
     "location": "Santa Cruz Public Libraries - Downtown Branch, 224 Church St, Santa Cruz, CA 95060, USA",
     "description": "<b>What: </b>Picture Bingo Time<br>Come enjoy a social time and play Bingo - it&#39\\;s pictures so adaptable for all. <br>Small Prizes too!!! <br><b>Where:</b> Community Room at the Down Town (Santa C",
@@ -21,7 +9,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 2
+    "id": 1
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -33,6 +21,18 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
+    "id": 2
+  },
+  {
+    "title": "Low Stem Swim Time",
+    "location": "Simpkins Family Swim Center, 979 17th Ave, Santa Cruz, CA 95062, USA",
+    "description": "When you check in at the desk, just let them know you are with Shared Adventures and the fee will be covered by us.  Please report to the desk any behaviors that are over stimulating to you.",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2026-12-17",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
     "id": 3
   },
   {
@@ -48,18 +48,6 @@
     "id": 4
   },
   {
-    "title": "Low Stem Swim Time",
-    "location": "Simpkins Family Swim Center, 979 17th Ave, Santa Cruz, CA 95062, USA",
-    "description": "When you check in at the desk, just let them know you are with Shared Adventures and the fee will be covered by us.  Please report to the desk any behaviors that are over stimulating to you.",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-17",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 5
-  },
-  {
     "title": "Adaptive Fitness -SCruz",
     "location": "100 Pioneer St suite c2, Santa Cruz, CA 95060, USA",
     "description": "A time to get add strength, balance, cardio skills and improve your health.<br>Certified instructors will be there to guide you.<br>It's a feel good and healthy time.<br><br>Please sign up so we can a",
@@ -69,7 +57,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 6
+    "id": 5
   },
   {
     "title": "3v3 Wheelchair Basketball Tournament",
@@ -85,6 +73,18 @@
     "org": "BORP",
     "lat": 37.8708393,
     "lng": -122.272863,
+    "id": 6
+  },
+  {
+    "title": "Archery at DeLaVeaga",
+    "location": "DeLaveaga County Park Archery Range, 141 Brookwood Dr, Santa Cruz, CA 95065, USA",
+    "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/arc",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2026-12-19",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
     "id": 7
   },
   {
@@ -100,18 +100,6 @@
     "id": 8
   },
   {
-    "title": "Archery at DeLaVeaga",
-    "location": "DeLaveaga County Park Archery Range, 141 Brookwood Dr, Santa Cruz, CA 95065, USA",
-    "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/arc",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-19",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 9
-  },
-  {
     "title": "Nov/Dec Art Class",
     "location": "115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
     "description": "<a href=\"https://www.eventbrite.com/e/art-class-and-creative-time-november-december-2026-tickets-2003417564867?aff=oddtdtcreator\"><b>Sign up for all 7 weeks! </b></a><br><br><p><strong><strong>What: <",
@@ -121,7 +109,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 10
+    "id": 9
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -133,7 +121,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 11
+    "id": 10
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -145,7 +133,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 12
+    "id": 11
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -157,7 +145,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 13
+    "id": 12
   },
   {
     "title": "Low Stem Swim Time",
@@ -169,7 +157,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 14
+    "id": 13
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -181,7 +169,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 15
+    "id": 14
   },
   {
     "title": "CAF-NorCal Adaptive Swim Clinic",
@@ -195,7 +183,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 16
+    "id": 15
   },
   {
     "title": "\"Not Medically Necessary\" Film Screening",
@@ -207,7 +195,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 17
+    "id": 16
   },
   {
     "title": "Art Class",
@@ -219,7 +207,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 18
+    "id": 17
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -231,7 +219,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 19
+    "id": 18
   },
   {
     "title": "Life on Wheels",
@@ -243,7 +231,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 20
+    "id": 19
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -255,7 +243,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 21
+    "id": 20
   },
   {
     "title": "Low Stem Swim Time",
@@ -267,7 +255,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 22
+    "id": 21
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -279,7 +267,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 23
+    "id": 22
   },
   {
     "title": "Archery at DeLaVeaga",
@@ -291,7 +279,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 24
+    "id": 23
   },
   {
     "title": "Balloon Art Class",
@@ -303,7 +291,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 25
+    "id": 24
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -311,6 +299,18 @@
     "description": "Come try out climbing.<br>We&#39\\;ll have a certified belayer for you.<br>Beginners and Advanced routes available.<br>We have a harness chair for those with mobility challenges.<br><a href=\"https://ww",
     "url": "https://sharedadventures.org/events/",
     "date": "2027-01-17",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 25
+  },
+  {
+    "title": "Sit-Fit - online with Nathan",
+    "location": "online",
+    "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-18",
     "city": "Santa Cruz",
     "org": "Shared Adventures",
     "lat": 37.050096,
@@ -330,18 +330,6 @@
     "id": 27
   },
   {
-    "title": "Sit-Fit - online with Nathan",
-    "location": "online",
-    "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2027-01-18",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 28
-  },
-  {
     "title": "Adaptive Fitness - Felton!!!",
     "location": "CrossFit SCM, 6500 CA-9, Felton, CA 95018, USA",
     "description": "<u></u><b>Adaptive Fitness Class!!!</b><br>A full body workout adapted to your needs/desires. <br>It can include: cardio, weights, balance and stretching.  <b><br></b><br><b>Who:</b> You<br><b>What:</",
@@ -351,7 +339,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 29
+    "id": 28
   },
   {
     "title": "Low Stem Swim Time",
@@ -363,7 +351,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 30
+    "id": 29
   },
   {
     "title": "Bowling at the Boardwalk",
@@ -375,7 +363,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 31
+    "id": 30
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -387,7 +375,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 32
+    "id": 31
   },
   {
     "title": "Art Class",
@@ -395,6 +383,18 @@
     "description": "Art class starts at 3:30pm with direct instructions for the days projects.<br>It will offer a creative art project each week and if time allows other creative options will be offered.<br>We ask that y",
     "url": "https://sharedadventures.org/events/",
     "date": "2027-01-24",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 32
+  },
+  {
+    "title": "Sit-Fit - online with Nathan",
+    "location": "online",
+    "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-25",
     "city": "Santa Cruz",
     "org": "Shared Adventures",
     "lat": 37.050096,
