@@ -1,12 +1,12 @@
 {
   "updated": "2026-12-16",
-  "total": 51,
+  "total": 52,
   "sources": {
     "BORP": {
       "count": 1,
       "method": "kept-previous",
       "stale": true,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci4xbAoFZdUmDoj7dRdMe, path: /v1/messages, type: not_found_error)",
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci69tb9EaUgwbduvz2L1h, path: /v1/messages, type: not_found_error)",
       "checked": "2026-12-16",
       "lastFresh": "unknown"
     },
@@ -14,7 +14,7 @@
       "count": 2,
       "method": "kept-previous",
       "stale": true,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci4xbh9Ns1L9FTyCk7ugw, path: /v1/messages, type: not_found_error)",
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci69u3eg9LPC9e4BuxL7Q, path: /v1/messages, type: not_found_error)",
       "checked": "2026-12-16",
       "lastFresh": "unknown"
     },
@@ -22,7 +22,7 @@
       "count": 0,
       "method": "none",
       "stale": false,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci4xbtMpKRgVXbh2Xr6Pn, path: /v1/messages, type: not_found_error)",
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci69uCzzopVz1UVZ3wC5n, path: /v1/messages, type: not_found_error)",
       "checked": "2026-12-16",
       "lastFresh": "2026-12-16"
     },
@@ -30,7 +30,7 @@
       "count": 0,
       "method": "none",
       "stale": false,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci4xciR4MDnFGW7hztG5W, path: /v1/messages, type: not_found_error)",
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci69uadkLXNA6ZKG2exnm, path: /v1/messages, type: not_found_error)",
       "checked": "2026-12-16",
       "lastFresh": "2026-12-16"
     },
@@ -38,12 +38,12 @@
       "count": 0,
       "method": "none",
       "stale": false,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci4xd2RH8PPTpGJVpPqfu, path: /v1/messages, type: not_found_error)",
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci69urLKJ6bZscchvsRq4, path: /v1/messages, type: not_found_error)",
       "checked": "2026-12-16",
       "lastFresh": "2026-12-16"
     },
     "Shared Adventures": {
-      "count": 48,
+      "count": 49,
       "method": "feed",
       "stale": false,
       "error": "",
@@ -54,7 +54,7 @@
       "count": 0,
       "method": "none",
       "stale": false,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci4xdiqdUfUAumheF6JXf, path: /v1/messages, type: not_found_error)",
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011Ci69vJH2cYjXcTURk9nxB, path: /v1/messages, type: not_found_error)",
       "checked": "2026-12-16",
       "lastFresh": "2026-12-16"
     }
