@@ -1,17 +1,5 @@
 [
   {
-    "title": "Bingo - in Person!",
-    "location": "Santa Cruz Public Libraries - Downtown Branch, 224 Church St, Santa Cruz, CA 95060, USA",
-    "description": "<b>What: </b>Picture Bingo Time<br>Come enjoy a social time and play Bingo - it&#39\\;s pictures so adaptable for all. <br>Small Prizes too!!! <br><b>Where:</b> Community Room at the Down Town (Santa C",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-15",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 1
-  },
-  {
     "title": "Adaptive Fitness - Felton!!!",
     "location": "CrossFit SCM, 6500 CA-9, Felton, CA 95018, USA",
     "description": "<u></u><b>Adaptive Fitness Class!!!</b><br>A full body workout adapted to your needs/desires. <br>It can include: cardio, weights, balance and stretching.  <b><br></b><br><b>Who:</b> You<br><b>What:</",
@@ -21,7 +9,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 2
+    "id": 1
   },
   {
     "title": "Low Stem Swim Time",
@@ -33,7 +21,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 3
+    "id": 2
   },
   {
     "title": "Nutcracker - Dress Rehersal",
@@ -45,7 +33,7 @@
     "org": "Shared Adventures",
     "lat": 36.9941295,
     "lng": -121.8903368,
-    "id": 4
+    "id": 3
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -57,7 +45,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 5
+    "id": 4
   },
   {
     "title": "3v3 Wheelchair Basketball Tournament",
@@ -73,6 +61,18 @@
     "org": "BORP",
     "lat": 37.8708393,
     "lng": -122.272863,
+    "id": 5
+  },
+  {
+    "title": "Flynn Creek Circus",
+    "location": "Capitola Mall, 1855 41st Ave, Capitola, CA 95010, USA",
+    "description": "Come enjoy an all human circus with incredible acrobatic acts. <br><br><a href=\"https://www.eventbrite.com/e/2000506530886?aff=oddtdtcreator\">Click Here for more info and sign ups</a>",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2026-12-19",
+    "city": "Capitola",
+    "org": "Shared Adventures",
+    "lat": 36.9754902,
+    "lng": -121.9536171,
     "id": 6
   },
   {
@@ -88,15 +88,15 @@
     "id": 7
   },
   {
-    "title": "Flynn Creek Circus",
-    "location": "Capitola Mall, 1855 41st Ave, Capitola, CA 95010, USA",
-    "description": "Come enjoy an all human circus with incredible acrobatic acts. <br><br><a href=\"https://www.eventbrite.com/e/2000506530886?aff=oddtdtcreator\">Click Here for more info and sign ups</a>",
+    "title": "Indoor Rock Climbing at P.E.",
+    "location": "Pacific Edge Climbing Gym, 104 Bronson St #12, Santa Cruz, CA 95062, USA",
+    "description": "Come try out climbing.<br>We&#39\\;ll have a certified belayer for you.<br>Beginners and Advanced routes available.<br>We have a harness chair for those with mobility challenges.<br><a href=\"https://ww",
     "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-19",
-    "city": "Capitola",
+    "date": "2026-12-20",
+    "city": "Santa Cruz",
     "org": "Shared Adventures",
-    "lat": 36.9754902,
-    "lng": -121.9536171,
+    "lat": 37.050096,
+    "lng": -121.99059,
     "id": 8
   },
   {
@@ -112,18 +112,6 @@
     "id": 9
   },
   {
-    "title": "Indoor Rock Climbing at P.E.",
-    "location": "Pacific Edge Climbing Gym, 104 Bronson St #12, Santa Cruz, CA 95062, USA",
-    "description": "Come try out climbing.<br>We&#39\\;ll have a certified belayer for you.<br>Beginners and Advanced routes available.<br>We have a harness chair for those with mobility challenges.<br><a href=\"https://ww",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-20",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 10
-  },
-  {
     "title": "Sit-Fit - online with Nathan",
     "location": "online",
     "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
@@ -133,7 +121,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 11
+    "id": 10
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -145,7 +133,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 12
+    "id": 11
   },
   {
     "title": "Low Stem Swim Time",
@@ -157,7 +145,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 13
+    "id": 12
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -169,7 +157,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 14
+    "id": 13
   },
   {
     "title": "CAF-NorCal Adaptive Swim Clinic",
@@ -183,7 +171,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 15
+    "id": 14
   },
   {
     "title": "\"Not Medically Necessary\" Film Screening",
@@ -195,7 +183,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 16
+    "id": 15
   },
   {
     "title": "Art Class",
@@ -207,7 +195,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 17
+    "id": 16
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -219,7 +207,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 18
+    "id": 17
   },
   {
     "title": "Life on Wheels",
@@ -231,7 +219,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 19
+    "id": 18
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -243,7 +231,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 20
+    "id": 19
   },
   {
     "title": "Low Stem Swim Time",
@@ -255,7 +243,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 21
+    "id": 20
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -267,14 +255,26 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 22
+    "id": 21
   },
   {
     "title": "Archery at DeLaVeaga",
     "location": "DeLaveaga County Park Archery Range, 141 Brookwood Dr, Santa Cruz, CA 95065, USA",
-    "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/arc",
+    "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/200",
     "url": "https://sharedadventures.org/events/",
     "date": "2027-01-16",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 22
+  },
+  {
+    "title": "Indoor Rock Climbing at P.E.",
+    "location": "Pacific Edge Climbing Gym, 104 Bronson St #12, Santa Cruz, CA 95062, USA",
+    "description": "Come try out climbing.<br>We&#39\\;ll have a certified belayer for you.<br>Beginners and Advanced routes available.<br>We have a harness chair for those with mobility challenges.<br><a href=\"https://ww",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-17",
     "city": "Santa Cruz",
     "org": "Shared Adventures",
     "lat": 37.050096,
@@ -294,11 +294,11 @@
     "id": 24
   },
   {
-    "title": "Indoor Rock Climbing at P.E.",
-    "location": "Pacific Edge Climbing Gym, 104 Bronson St #12, Santa Cruz, CA 95062, USA",
-    "description": "Come try out climbing.<br>We&#39\\;ll have a certified belayer for you.<br>Beginners and Advanced routes available.<br>We have a harness chair for those with mobility challenges.<br><a href=\"https://ww",
+    "title": "Santa Cruz Warriors Game",
+    "location": "Kaiser Permanente Arena, 140 Front St, Santa Cruz, CA 95060, USA",
+    "description": "Grab a ticket and cheer on our local Warriors Team.<br>And hopefully get a picture with Maverick's. <br><br><a href=\"https://www.gofevo.com/event/Sharedadventures7\">Click here to get your tickets.</a>",
     "url": "https://sharedadventures.org/events/",
-    "date": "2027-01-17",
+    "date": "2027-01-18",
     "city": "Santa Cruz",
     "org": "Shared Adventures",
     "lat": 37.050096,
@@ -318,11 +318,11 @@
     "id": 26
   },
   {
-    "title": "Santa Cruz Warriors Game",
-    "location": "Kaiser Permanente Arena, 140 Front St, Santa Cruz, CA 95060, USA",
-    "description": "Grab a ticket and cheer on our local Warriors Team.<br>And hopefully get a picture with Maverick's. <br><br><a href=\"https://www.gofevo.com/event/Sharedadventures7\">Click here to get your tickets.</a>",
+    "title": "Bingo - in Person!",
+    "location": "Santa Cruz Public Libraries - Downtown Branch, 224 Church St, Santa Cruz, CA 95060, USA",
+    "description": "<b>What: </b>Picture Bingo Time<br>Come enjoy a social time and play Bingo - it&#39\\;s pictures so adaptable for all. <br>Small Prizes too!!! <br><b>Where:</b> Community Room at the Down Town (Santa C",
     "url": "https://sharedadventures.org/events/",
-    "date": "2027-01-18",
+    "date": "2027-01-19",
     "city": "Santa Cruz",
     "org": "Shared Adventures",
     "lat": 37.050096,
@@ -402,6 +402,30 @@
     "id": 33
   },
   {
+    "title": "Adaptive Fitness - Felton!!!",
+    "location": "CrossFit SCM, 6500 CA-9, Felton, CA 95018, USA",
+    "description": "<u></u><b>Adaptive Fitness Class!!!</b><br>A full body workout adapted to your needs/desires. <br>It can include: cardio, weights, balance and stretching.  <b><br></b><br><b>Who:</b> You<br><b>What:</",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-27",
+    "city": "Felton",
+    "org": "Shared Adventures",
+    "lat": 37.0513364,
+    "lng": -122.07329,
+    "id": 34
+  },
+  {
+    "title": "Adaptive Fitness -SCruz",
+    "location": "100 Pioneer St suite c2, Santa Cruz, CA 95060, USA",
+    "description": "A time to get add strength, balance, cardio skills and improve your health.<br>Certified instructors will be there to guide you.<br>It's a feel good and healthy time.<br><br>Please sign up so we can a",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-29",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 35
+  },
+  {
     "title": "Art Class",
     "location": "Midtown Community Center, 115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
     "description": "Art class starts at 3:30pm with direct instructions for the days projects.<br>It will offer a creative art project each week and if time allows other creative options will be offered.<br>We ask that y",
@@ -411,7 +435,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 34
+    "id": 36
   },
   {
     "title": "Art Class",
@@ -423,7 +447,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 35
+    "id": 37
   },
   {
     "title": "Life on Wheels",
@@ -435,7 +459,19 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 36
+    "id": 38
+  },
+  {
+    "title": "Bingo - in Person!",
+    "location": "Santa Cruz Public Libraries - Downtown Branch, 224 Church St, Santa Cruz, CA 95060, USA",
+    "description": "<b>What: </b>Picture Bingo Time<br>Come enjoy a social time and play Bingo - it&#39\\;s pictures so adaptable for all. <br>Small Prizes too!!! <br><b>Where:</b> Community Room at the Down Town (Santa C",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-02-16",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 39
   },
   {
     "title": "Bowling at the Boardwalk",
@@ -447,19 +483,31 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 37
+    "id": 40
+  },
+  {
+    "title": "Science Saturday",
+    "location": "The Santa Cruz Children’s Museum of Discovery, 1855 41st Ave #10, Capitola, CA 95010, USA",
+    "description": "Come experiment with ice - make clouds, build frozen creations, and more. Let the desk know you are with Shared Adventures. $5 and up donation appreciated.",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-02-20",
+    "city": "Capitola",
+    "org": "Shared Adventures",
+    "lat": 36.9754902,
+    "lng": -121.9536171,
+    "id": 41
   },
   {
     "title": "Archery at DeLaVeaga",
     "location": "DeLaveaga County Park Archery Range, 141 Brookwood Dr, Santa Cruz, CA 95065, USA",
-    "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/arc",
+    "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/200",
     "url": "https://sharedadventures.org/events/",
     "date": "2027-02-20",
     "city": "Santa Cruz",
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 38
+    "id": 42
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -471,7 +519,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 39
+    "id": 43
   },
   {
     "title": "Tie dye class",
@@ -483,7 +531,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 40
+    "id": 44
   },
   {
     "title": "Life on Wheels",
@@ -495,7 +543,19 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 41
+    "id": 45
+  },
+  {
+    "title": "Bingo - in Person!",
+    "location": "Santa Cruz Public Libraries - Downtown Branch, 224 Church St, Santa Cruz, CA 95060, USA",
+    "description": "<b>What: </b>Picture Bingo Time<br>Come enjoy a social time and play Bingo - it&#39\\;s pictures so adaptable for all. <br>Small Prizes too!!! <br><b>Where:</b> Community Room at the Down Town (Santa C",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-03-16",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 46
   },
   {
     "title": "SCruz Mission Field Trip",
@@ -507,7 +567,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 42
+    "id": 47
   },
   {
     "title": "Wonderball Dance",
@@ -519,7 +579,7 @@
     "org": "Shared Adventures",
     "lat": 36.9941295,
     "lng": -121.8903368,
-    "id": 43
+    "id": 48
   },
   {
     "title": "Park Day",
@@ -531,7 +591,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 44
+    "id": 49
   },
   {
     "title": "DOB",
@@ -543,7 +603,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 45
+    "id": 50
   },
   {
     "title": "stRoll at Henry Cowell Redwoods",
@@ -555,6 +615,6 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 46
+    "id": 51
   }
 ]
