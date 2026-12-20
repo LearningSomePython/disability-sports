@@ -1,45 +1,5 @@
 [
   {
-    "title": "3v3 Wheelchair Basketball Tournament",
-    "date": "2026-12-19",
-    "city": "Berkeley",
-    "sports": [
-      "wheelchair basketball"
-    ],
-    "description": "Three-on-three wheelchair basketball tournament.",
-    "free": false,
-    "recurring": false,
-    "url": "https://borp.app.neoncrm.com/np/clients/borp/publicaccess/eventCalendarBig.jsp?year=2026&month=11",
-    "org": "BORP",
-    "lat": 37.8708393,
-    "lng": -122.272863,
-    "id": 1
-  },
-  {
-    "title": "Archery at DeLaVeaga",
-    "location": "DeLaveaga County Park Archery Range, 141 Brookwood Dr, Santa Cruz, CA 95065, USA",
-    "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/arc",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-19",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 2
-  },
-  {
-    "title": "Flynn Creek Circus",
-    "location": "Capitola Mall, 1855 41st Ave, Capitola, CA 95010, USA",
-    "description": "Come enjoy an all human circus with incredible acrobatic acts. <br><br><a href=\"https://www.eventbrite.com/e/2000506530886?aff=oddtdtcreator\">Click Here for more info and sign ups</a>",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2026-12-19",
-    "city": "Capitola",
-    "org": "Shared Adventures",
-    "lat": 36.9754902,
-    "lng": -121.9536171,
-    "id": 3
-  },
-  {
     "title": "Nov/Dec Art Class",
     "location": "115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
     "description": "<a href=\"https://www.eventbrite.com/e/art-class-and-creative-time-november-december-2026-tickets-2003417564867?aff=oddtdtcreator\"><b>Sign up for all 7 weeks! </b></a><br><br><p><strong><strong>What: <",
@@ -49,7 +9,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 4
+    "id": 1
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -61,7 +21,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 5
+    "id": 2
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -73,7 +33,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 6
+    "id": 3
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -85,7 +45,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 7
+    "id": 4
   },
   {
     "title": "Low Stem Swim Time",
@@ -97,7 +57,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 8
+    "id": 5
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -109,7 +69,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 9
+    "id": 6
   },
   {
     "title": "CAF-NorCal Adaptive Swim Clinic",
@@ -123,7 +83,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 10
+    "id": 7
   },
   {
     "title": "\"Not Medically Necessary\" Film Screening",
@@ -135,7 +95,7 @@
     "recurring": false,
     "url": "https://www.challengedathletes.org/region/norcal/",
     "org": "CAF NorCal",
-    "id": 11
+    "id": 8
   },
   {
     "title": "Art Class",
@@ -147,7 +107,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 12
+    "id": 9
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -159,7 +119,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 13
+    "id": 10
   },
   {
     "title": "Life on Wheels",
@@ -171,7 +131,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 14
+    "id": 11
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -183,7 +143,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 15
+    "id": 12
   },
   {
     "title": "Low Stem Swim Time",
@@ -195,7 +155,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 16
+    "id": 13
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -207,7 +167,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 17
+    "id": 14
   },
   {
     "title": "Archery at DeLaVeaga",
@@ -219,7 +179,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 18
+    "id": 15
   },
   {
     "title": "Balloon Art Class",
@@ -231,7 +191,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 19
+    "id": 16
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -243,7 +203,19 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 20
+    "id": 17
+  },
+  {
+    "title": "Sit-Fit - online with Nathan",
+    "location": "online",
+    "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-18",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 18
   },
   {
     "title": "Santa Cruz Warriors Game",
@@ -255,19 +227,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 21
-  },
-  {
-    "title": "Sit-Fit - online with Nathan",
-    "location": "online",
-    "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2027-01-18",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 22
+    "id": 19
   },
   {
     "title": "Bingo - in Person!",
@@ -279,7 +239,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 23
+    "id": 20
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -291,19 +251,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 24
-  },
-  {
-    "title": "Bowling at the Boardwalk",
-    "location": "Boardwalk Bowl, 115 Cliff St, Santa Cruz, CA 95060, USA",
-    "description": "Come bowl with us.<br><a href=\"https://www.eventbrite.com/e/bowling-in-2027-jan-feb-march-and-april-tickets-2003627844820?aff=oddtdtcreator\">Sign up- Click Here</a>",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2027-01-21",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 25
+    "id": 21
   },
   {
     "title": "Low Stem Swim Time",
@@ -315,7 +263,19 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 26
+    "id": 22
+  },
+  {
+    "title": "Bowling at the Boardwalk",
+    "location": "Boardwalk Bowl, 115 Cliff St, Santa Cruz, CA 95060, USA",
+    "description": "Come bowl with us.<br><a href=\"https://www.eventbrite.com/e/bowling-in-2027-jan-feb-march-and-april-tickets-2003627844820?aff=oddtdtcreator\">Sign up- Click Here</a>",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-21",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 23
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -327,7 +287,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 27
+    "id": 24
   },
   {
     "title": "Art Class",
@@ -339,7 +299,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 28
+    "id": 25
   },
   {
     "title": "Sit-Fit - online with Nathan",
@@ -351,7 +311,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 29
+    "id": 26
   },
   {
     "title": "Adaptive Fitness - Felton!!!",
@@ -363,7 +323,7 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 30
+    "id": 27
   },
   {
     "title": "Low Stem Swim Time",
@@ -375,7 +335,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 31
+    "id": 28
   },
   {
     "title": "Adaptive Fitness -SCruz",
@@ -387,7 +347,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 32
+    "id": 29
   },
   {
     "title": "Art Class",
@@ -399,7 +359,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 33
+    "id": 30
   },
   {
     "title": "Art Class",
@@ -411,7 +371,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 34
+    "id": 31
   },
   {
     "title": "Life on Wheels",
@@ -423,7 +383,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 35
+    "id": 32
   },
   {
     "title": "Bingo - in Person!",
@@ -435,7 +395,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 36
+    "id": 33
   },
   {
     "title": "Bowling at the Boardwalk",
@@ -447,19 +407,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 37
-  },
-  {
-    "title": "Archery at DeLaVeaga",
-    "location": "DeLaveaga County Park Archery Range, 141 Brookwood Dr, Santa Cruz, CA 95065, USA",
-    "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/200",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2027-02-20",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 38
+    "id": 34
   },
   {
     "title": "Science Saturday",
@@ -471,7 +419,19 @@
     "org": "Shared Adventures",
     "lat": 36.9754902,
     "lng": -121.9536171,
-    "id": 39
+    "id": 35
+  },
+  {
+    "title": "Archery at DeLaVeaga",
+    "location": "DeLaveaga County Park Archery Range, 141 Brookwood Dr, Santa Cruz, CA 95065, USA",
+    "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/200",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-02-20",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 36
   },
   {
     "title": "Indoor Rock Climbing at P.E.",
@@ -483,7 +443,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 40
+    "id": 37
   },
   {
     "title": "Tie dye class",
@@ -495,7 +455,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 41
+    "id": 38
   },
   {
     "title": "Life on Wheels",
@@ -507,7 +467,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 42
+    "id": 39
   },
   {
     "title": "Bingo - in Person!",
@@ -519,7 +479,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 43
+    "id": 40
   },
   {
     "title": "Bowling at the Boardwalk",
@@ -531,7 +491,19 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 44
+    "id": 41
+  },
+  {
+    "title": "Archery at DeLaVeaga",
+    "location": "DeLaveaga County Park Archery Range, 141 Brookwood Dr, Santa Cruz, CA 95065, USA",
+    "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/200",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-03-20",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
+    "id": 42
   },
   {
     "title": "SCruz Mission Field Trip",
@@ -543,7 +515,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 45
+    "id": 43
   },
   {
     "title": "Wonderball Dance",
@@ -555,7 +527,7 @@
     "org": "Shared Adventures",
     "lat": 36.9941295,
     "lng": -121.8903368,
-    "id": 46
+    "id": 44
   },
   {
     "title": "BOPR Bike Ride",
@@ -567,7 +539,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 47
+    "id": 45
   },
   {
     "title": "Park Day",
@@ -579,7 +551,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 48
+    "id": 46
   },
   {
     "title": "DOB",
@@ -591,7 +563,7 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
-    "id": 49
+    "id": 47
   },
   {
     "title": "stRoll at Henry Cowell Redwoods",
@@ -603,6 +575,6 @@
     "org": "Shared Adventures",
     "lat": 37.0513364,
     "lng": -122.07329,
-    "id": 50
+    "id": 48
   }
 ]
