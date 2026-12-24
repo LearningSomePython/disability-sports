@@ -386,18 +386,6 @@
     "id": 32
   },
   {
-    "title": "Science Saturday",
-    "location": "The Santa Cruz Children’s Museum of Discovery, 1855 41st Ave #10, Capitola, CA 95010, USA",
-    "description": "Come experiment with ice - make clouds, build frozen creations, and more. Let the desk know you are with Shared Adventures. $5 and up donation appreciated.",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2027-02-20",
-    "city": "Capitola",
-    "org": "Shared Adventures",
-    "lat": 36.9754902,
-    "lng": -121.9536171,
-    "id": 33
-  },
-  {
     "title": "Archery at DeLaVeaga",
     "location": "DeLaveaga County Park Archery Range, 141 Brookwood Dr, Santa Cruz, CA 95065, USA",
     "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/200",
@@ -407,6 +395,18 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
+    "id": 33
+  },
+  {
+    "title": "Science Saturday",
+    "location": "The Santa Cruz Children’s Museum of Discovery, 1855 41st Ave #10, Capitola, CA 95010, USA",
+    "description": "Come experiment with ice - make clouds, build frozen creations, and more. Let the desk know you are with Shared Adventures. $5 and up donation appreciated.",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-02-20",
+    "city": "Capitola",
+    "org": "Shared Adventures",
+    "lat": 36.9754902,
+    "lng": -121.9536171,
     "id": 34
   },
   {
