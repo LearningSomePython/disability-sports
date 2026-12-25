@@ -1,62 +1,62 @@
 {
-  "updated": "2026-12-24",
+  "updated": "2026-12-25",
   "total": 47,
   "sources": {
     "BORP": {
       "count": 0,
       "method": "none",
       "stale": false,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiM827HimxRG6n1QTr9af, path: /v1/messages, type: not_found_error)",
-      "checked": "2026-12-24",
-      "lastFresh": "2026-12-24"
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiP1ADsGeLfx7DPvobLuq, path: /v1/messages, type: not_found_error)",
+      "checked": "2026-12-25",
+      "lastFresh": "2026-12-25"
     },
     "CAF NorCal": {
       "count": 2,
       "method": "kept-previous",
       "stale": true,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiM82au9TLEwfVHpfYwUY, path: /v1/messages, type: not_found_error)",
-      "checked": "2026-12-24",
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiP1AheN67U2MX7wAxsnH, path: /v1/messages, type: not_found_error)",
+      "checked": "2026-12-25",
       "lastFresh": "unknown"
     },
     "Special Olympics NorCal": {
       "count": 0,
       "method": "none",
       "stale": false,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiM82muBbnHGxGZUcmZDP, path: /v1/messages, type: not_found_error)",
-      "checked": "2026-12-24",
-      "lastFresh": "2026-12-24"
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiP1Au2E4MuwsKKYTewKj, path: /v1/messages, type: not_found_error)",
+      "checked": "2026-12-25",
+      "lastFresh": "2026-12-25"
     },
     "BAADS": {
       "count": 0,
       "method": "none",
       "stale": false,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiM83G46jNd3mDUj6vPzd, path: /v1/messages, type: not_found_error)",
-      "checked": "2026-12-24",
-      "lastFresh": "2026-12-24"
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiP1BT9krzqhW3N5XftwL, path: /v1/messages, type: not_found_error)",
+      "checked": "2026-12-25",
+      "lastFresh": "2026-12-25"
     },
     "Achilles SF Bay Area": {
       "count": 0,
       "method": "none",
       "stale": false,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiM83aXquZwozC3i66Bgt, path: /v1/messages, type: not_found_error)",
-      "checked": "2026-12-24",
-      "lastFresh": "2026-12-24"
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiP1BnhFFD3FTHjCe7bce, path: /v1/messages, type: not_found_error)",
+      "checked": "2026-12-25",
+      "lastFresh": "2026-12-25"
     },
     "Shared Adventures": {
       "count": 45,
       "method": "feed",
       "stale": false,
       "error": "",
-      "checked": "2026-12-24",
-      "lastFresh": "2026-12-24"
+      "checked": "2026-12-25",
+      "lastFresh": "2026-12-25"
     },
     "Move United": {
       "count": 0,
       "method": "none",
       "stale": false,
-      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiM844c3ndCEBGPajsH2Z, path: /v1/messages, type: not_found_error)",
-      "checked": "2026-12-24",
-      "lastFresh": "2026-12-24"
+      "error": "404 model: claude-sonnet-4-5 was not found. It was retired on 2026-11-30. See https://platform.claude.com/docs/en/about-claude/model-deprecations (request_id: req_011CiP1CHoxMcYQEJEeWg7So, path: /v1/messages, type: not_found_error)",
+      "checked": "2026-12-25",
+      "lastFresh": "2026-12-25"
     }
   }
 }
