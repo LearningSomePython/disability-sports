@@ -146,18 +146,6 @@
     "id": 12
   },
   {
-    "title": "Balloon Art Class",
-    "location": "115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
-    "description": "A special art class with Leigh Ann who does our balloons at spring dance and camp. She will be teaching you how to make simple creative balloon designs.<br><br><a href=\"https://www.eventbrite.com/e/20",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2027-01-17",
-    "city": "Santa Cruz",
-    "org": "Shared Adventures",
-    "lat": 37.050096,
-    "lng": -121.99059,
-    "id": 13
-  },
-  {
     "title": "Indoor Rock Climbing at P.E.",
     "location": "Pacific Edge Climbing Gym, 104 Bronson St #12, Santa Cruz, CA 95062, USA",
     "description": "Come try out climbing.<br>We&#39\\;ll have a certified belayer for you.<br>Beginners and Advanced routes available.<br>We have a harness chair for those with mobility challenges.<br><a href=\"https://ww",
@@ -167,12 +155,24 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
+    "id": 13
+  },
+  {
+    "title": "Balloon Art Class",
+    "location": "115 S Morrissey Ave, Santa Cruz, CA 95062, USA",
+    "description": "A special art class with Leigh Ann who does our balloons at spring dance and camp. She will be teaching you how to make simple creative balloon designs.<br><br><a href=\"https://www.eventbrite.com/e/20",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-01-17",
+    "city": "Santa Cruz",
+    "org": "Shared Adventures",
+    "lat": 37.050096,
+    "lng": -121.99059,
     "id": 14
   },
   {
-    "title": "Sit-Fit - online with Nathan",
-    "location": "online",
-    "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
+    "title": "Santa Cruz Warriors Game",
+    "location": "Kaiser Permanente Arena, 140 Front St, Santa Cruz, CA 95060, USA",
+    "description": "Grab a ticket and cheer on our local Warriors Team.<br>And hopefully get a picture with Maverick's. <br><br><a href=\"https://www.gofevo.com/event/Sharedadventures7\">Click here to get your tickets.</a>",
     "url": "https://sharedadventures.org/events/",
     "date": "2027-01-18",
     "city": "Santa Cruz",
@@ -182,9 +182,9 @@
     "id": 15
   },
   {
-    "title": "Santa Cruz Warriors Game",
-    "location": "Kaiser Permanente Arena, 140 Front St, Santa Cruz, CA 95060, USA",
-    "description": "Grab a ticket and cheer on our local Warriors Team.<br>And hopefully get a picture with Maverick's. <br><br><a href=\"https://www.gofevo.com/event/Sharedadventures7\">Click here to get your tickets.</a>",
+    "title": "Sit-Fit - online with Nathan",
+    "location": "online",
+    "description": "Nathan Perkins, a certified inclusive fitness instructor and former Paralympic athlete, leads this 30 minute class that is a combination of stretches, strength and cardio exercises all done in a seate",
     "url": "https://sharedadventures.org/events/",
     "date": "2027-01-18",
     "city": "Santa Cruz",
@@ -386,18 +386,6 @@
     "id": 32
   },
   {
-    "title": "Science Saturday",
-    "location": "The Santa Cruz Children’s Museum of Discovery, 1855 41st Ave #10, Capitola, CA 95010, USA",
-    "description": "Come experiment with ice - make clouds, build frozen creations, and more. Let the desk know you are with Shared Adventures. $5 and up donation appreciated.",
-    "url": "https://sharedadventures.org/events/",
-    "date": "2027-02-20",
-    "city": "Capitola",
-    "org": "Shared Adventures",
-    "lat": 36.9754902,
-    "lng": -121.9536171,
-    "id": 33
-  },
-  {
     "title": "Archery at DeLaVeaga",
     "location": "DeLaveaga County Park Archery Range, 141 Brookwood Dr, Santa Cruz, CA 95065, USA",
     "description": "<u></u>The 3rd Saturday of the Month -Santa Cruz Archers will host us at De LaVeaga.<br>They will teach, instruct, and help you.  All abilities welcome<br><br><a href=\"https://www.eventbrite.com/e/200",
@@ -407,6 +395,18 @@
     "org": "Shared Adventures",
     "lat": 37.050096,
     "lng": -121.99059,
+    "id": 33
+  },
+  {
+    "title": "Science Saturday",
+    "location": "The Santa Cruz Children’s Museum of Discovery, 1855 41st Ave #10, Capitola, CA 95010, USA",
+    "description": "Come experiment with ice - make clouds, build frozen creations, and more. Let the desk know you are with Shared Adventures. $5 and up donation appreciated.",
+    "url": "https://sharedadventures.org/events/",
+    "date": "2027-02-20",
+    "city": "Capitola",
+    "org": "Shared Adventures",
+    "lat": 36.9754902,
+    "lng": -121.9536171,
     "id": 34
   },
   {
